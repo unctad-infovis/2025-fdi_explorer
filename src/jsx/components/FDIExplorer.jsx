@@ -240,7 +240,7 @@ const App = forwardRef((props, ref) => {
           },
           subtitle: {
             align: 'left',
-            enabled: true,
+            enabled: false,
             style: {
               color: 'rgba(0, 0, 0, 0.8)',
               fontSize: '16px',
